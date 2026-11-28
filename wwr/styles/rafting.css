@@ -17,14 +17,22 @@
   box-sizing: border-box;
 }
 
+/* Header */
 header {
   background-color: var(--primary-color);
   color: var(--accent2-color);
+  display: grid;
+  grid-template-columns: 1.5fr 2fr;
+  align-items: center;
 }
 
-body {
-  font-family: var(--body-font);
-  color: var(--accent1-color)
+header img {
+  justify-self: center;
+}
+
+nav ul {
+  display: flex;
+  justify-content: space-around;
 }
 
 header,
@@ -34,10 +42,31 @@ footer {
   margin: 0 auto;
 }
 
+/* Body */
+body {
+  font-family: var(--body-font);
+  color: var(--accent1-color)
+}
+
+/* Main */
+
+/* Titles */
+
 h1,
 h2 {
   font-family: var(--heading-font);
   color: var(--primary-color);
+}
+
+h1 {
+  position: absolute;
+  top: 20px;
+  width: 100%;
+  padding: 16px;
+  text-align: center;
+  background-color: var(--secondary-color);
+  color: #fff;
+
 }
 
 nav,
@@ -63,17 +92,6 @@ article {
 
 }
 
-h1 {
-  position: absolute;
-  top: 20px;
-  width: 100%;
-  padding: 16px;
-  text-align: center;
-  background-color: var(--secondary-color);
-  color: #fff;
-
-}
-
 .hero article {
   position: absolute;
   bottom: 5px;
@@ -87,4 +105,67 @@ h1 {
   width: 125px;
   border: 2px solid #0000;
 
+}
+
+/* ------ Section History ------ */
+.history h2 {
+  text-align: center;
+}
+
+.history {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.5fr;
+  align-items: first center;
+}
+
+.history img {
+  width: 100%;
+  flex-direction: row;
+}
+
+/* grid explicit selection */
+.history h2 {
+  grid-column: 1/4;
+  grid-row: 1;
+}
+
+/* ------ Section Adventure ------ */
+.adventure h2 {
+  text-align: center;
+}
+
+.image-adventure-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+figure {
+  margin: 10px;
+  text-align: center;
+}
+
+figure img {
+  width: 100%;
+  max-width: 150px;
+  ;
+}
+
+/* ---- Footer ---- */
+footer {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+}
+
+footer p {
+  justify-self: end;
+}
+
+.socialmedia {
+  justify-self: center;
+}
+
+.socialmedia img {
+  width: 100%;
+  max-width: 50px;
 }
