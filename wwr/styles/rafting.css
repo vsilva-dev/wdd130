@@ -50,20 +50,13 @@ body {
 
 /* Main */
 
-/* Titles */
-
-h1,
-h2 {
-  font-family: var(--heading-font);
-  color: var(--primary-color);
-}
-
 h1 {
   position: absolute;
   top: 20px;
   width: 100%;
   padding: 16px;
   text-align: center;
+  font-family: var(--heading-font);
   background-color: var(--secondary-color);
   color: #fff;
 
@@ -124,11 +117,14 @@ article {
   grid-column: 1/4;
   grid-row: 1;
   text-align: center;
+  color: var(--primary-color);
 }
 
 /* ------ Section Adventure ------ */
 .adventure h2 {
   text-align: center;
+  color: var(--primary-color);
+
 }
 
 .image-adventure-grid {
