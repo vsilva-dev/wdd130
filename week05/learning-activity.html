@@ -1,0 +1,130 @@
+<!-- Table used to create visual representation of tabular data -->
+<!-- When to use tables:
+  - only for displaying tabular data that naturally fits in rows and columns 
+-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <main>
+    <!-- TABLE: Students -->
+    <table>
+      <!-- Indica cual es el titulo de la tabla -->
+      <caption>Student Test Scores</caption>
+      <!-- Header -->
+      <tr>
+        <th>Student Name</th>
+        <th>Math Score</th>
+        <th>Science Score</th>
+      </tr>
+      <!-- Data -->
+      <tr>
+        <td>Maria</td>
+        <td>85</td>
+        <td>92</td>
+      </tr>
+      <tr>
+        <td>John</td>
+        <td>78</td>
+        <td>88</td>
+      </tr>
+    </table>
+    <!-- Table Products -->
+    <table>
+      <caption>Products</caption>
+      <thead>
+        <tr>
+          <th scope="col">Item</th>
+          <th scope="col">Price</th>
+          <th scope="col">Quantity</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td>Pencil</td>
+          <td>$0.75</td>
+          <td>12</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr>
+          <th scope="row">Total</th>
+          <td>$26.50</td>
+          <td>17</td>
+        </tr>
+      </tfoot>
+    </table>
+
+    <!-- Table Days - Spanning Multiple Cells -->
+    <table>
+
+      <tr>
+        <th>Time</th>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+      </tr>
+
+      <tr>
+        <td>9:00 AM</td>
+        <td>Math</td>
+        <td>Science</td>
+        <td>History</td>
+      </tr>
+
+      <tr>
+        <td>12:00 PM</td>
+        <td colspan="3">Lunch Break</td>
+      </tr>
+
+      <tr>
+        <td>1:00 PM</td>
+        <td>English</td>
+        <td>Art</td>
+        <td>Music</td>
+      </tr>
+    </table>
+
+    <!-- Table - Using Rowspan -->
+    <table>
+      <caption>Using Rowspan</caption>
+      <thead>
+        <tr>
+          <th>Student</th>
+          <th>Course</th>
+          <th>Term</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr>
+          <td rowspan="2"> Sarah</td>
+          <td>Web Design</td>
+          <td>Fall</td>
+        </tr>
+        <tr>
+          <td>Web Design</td>
+          <td>Spring</td>
+        </tr>
+        <tr>
+          <td>David</td>
+          <td>Programming</td>
+          <td>Fall</td>
+        </tr>
+      </tbody>
+
+    </table>
+
+
+  </main>
+
+</body>
+
+</html>
