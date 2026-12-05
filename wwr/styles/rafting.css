@@ -162,3 +162,111 @@ footer p {
   width: 100%;
   max-width: 50px;
 }
+
+/* --- CONTACT --- */
+
+.grid-map-form {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+  width: 100%;
+  max-width: 840px;
+  margin-top: 20px;
+  gap: 10px;
+  align-items: start;
+}
+
+.form-contact {
+  grid-column: 2;
+  grid-column: start;
+  width: 100%;
+}
+
+.map iframe {
+  width: 500px;
+  height: 470px;
+  border: none;
+  justify-self: start;
+}
+
+.contact-info {
+  margin-top: 0.5rem;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  justify-items: center;
+  position: relative;
+  gap: 0.1rem;
+
+  color: #000;
+  font-family: var(--heading-font);
+}
+
+.contact-title,
+.contact-address,
+.contact-state,
+.contact-phone,
+.contact-email {
+  display: block;
+  color: #000;
+  background-color: #fff;
+  padding: 2px;
+  margin: 0 auto;
+  position: static;
+  font-weight: bold;
+
+}
+
+.form-contact {
+  max-width: 45%;
+}
+
+.form-contact fieldset {
+  border: none;
+}
+
+fieldset div {
+  display: grid;
+  gap: 0.5rem;
+  justify-self: auto;
+  padding: 1rem;
+}
+
+input {
+  padding: 0.5rem;
+  border-radius: 5px;
+}
+
+.form-item {
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  gap: 0.2rem;
+  align-items: center;
+  padding: 0.5rem;
+  margin: 0 auto;
+}
+
+.textarea {
+  grid-template-columns: 1fr;
+}
+
+textarea {
+  padding: .75rem;
+  border-radius: 5px;
+}
+
+button {
+  width: 100%;
+  margin: 0 auto;
+  padding: .3rem;
+}
+
+.team-pictures {
+  display: grid;
+  grid-column: 3;
+  grid-row: 2;
+}
+
+.team-pictures h2 {
+  grid-column: 1/3;
+  justify-self: center;
+}
